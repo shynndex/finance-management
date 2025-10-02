@@ -1,0 +1,12 @@
+{
+  "name": "finance-manager-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for Personal Finance Manager",
+  "scripts": {
+    "start": "serve -s public",
+    "dev": "serve public"
+  },
+  "dependencies": {
+    "serve": "^14.0.0"
+  }
+}

@@ -1,0 +1,37 @@
+# Go binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go test files
+*.test
+
+# Go coverage files
+*.out
+
+# Local database
+*.db
+*.db-journal
+
+# Environment files
+.env
+
+# Build directory
+bin/
+
+# Go workspace file
+go.work
+
+# SQLite database files
+finance.db
+*.sqlite
+*.sqlite3
+
+# Log files
+*.log
+
+# Temporary files
+tmp/
+temp/
